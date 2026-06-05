@@ -1,0 +1,104 @@
+.section {
+  padding: 7rem 3rem;
+}
+
+.label {
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--accent2);
+  margin-bottom: 3rem;
+  display: flex; align-items: center; gap: 1rem;
+}
+.label span {
+  display: inline-block;
+  width: 2rem; height: 1px;
+  background: var(--accent2);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: center;
+}
+
+.left, .skillsGrid {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.visible { opacity: 1 !important; transform: translateY(0) !important; }
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 3.5vw, 4rem);
+  line-height: 1.1;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+.title em { font-style: italic; color: var(--accent); }
+
+.text {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.85;
+  margin-bottom: 1.2rem;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  border-top: 1px solid var(--border);
+  padding-top: 2rem;
+  margin-top: 2rem;
+}
+
+.num {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 0.75rem;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: 0.3rem;
+}
+
+.skillsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.skillItem {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  padding: 1.1rem 1.3rem;
+  border-radius: 4px;
+  transition: border-color 0.3s, transform 0.3s;
+}
+.skillItem:hover { border-color: var(--accent2); transform: translateY(-3px); }
+
+.skillName {
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.skillType {
+  font-size: 0.7rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+}
+
+@media (max-width: 768px) {
+  .section { padding: 5rem 1.5rem; }
+  .grid { grid-template-columns: 1fr; gap: 3rem; }
+}
