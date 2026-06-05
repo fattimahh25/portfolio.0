@@ -41,7 +41,7 @@ const projects = [
   },
   {
     num: 'Project 05',
-    name: 'Firebase Portfolio',
+    name: 'This Portfolio',
     desc: 'A hand-crafted personal portfolio with editorial aesthetics, smooth animations, and thoughtful design. Built to showcase work and personality — because how you present matters as much as what you present.',
     tags: [{ label: 'Personal', cls: 'tagGold' }],
     tech: ['React', 'Vite', 'CSS Modules'],
